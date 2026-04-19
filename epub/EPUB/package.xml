@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="3.0" xml:lang="en" unique-identifier="pub-id" prefix="cc: http://creativecommons.org/ns# rendition: http://www.idpf.org/vocab/rendition/# kotobee: https://www.kotobee.com/vocab# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xmlns="http://www.idpf.org/2007/opf">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+        <dc:title id="title">Relasi dan Fungsi - Modul Ajar Berbasis Deep Learning</dc:title>
+
+        <dc:identifier id="pub-id">urn:uuid:cbe95902-d5f1-48f6-92f8-30708bd4420c</dc:identifier>
+        <meta name="cover" content="img1" />
+
+        <dc:creator>MARHANI</dc:creator>
+        <dc:publisher>N/A</dc:publisher>
+        <dc:rights>Kotobee</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:description>No description available</dc:description>
+        <meta property="dcterms:modified">2026-04-19T10:26:37Z</meta>
+        <meta property="rendition:layout">reflowable</meta>
+        <meta property="rendition:orientation">auto</meta>
+        <meta property="ibooks:interactive">true</meta>
+        <meta property="ibooks:specified-fonts">false</meta>
+        <meta property="kotobee:version">1.9.5</meta>
+        <meta property="kotobee:build">3718</meta>
+        
+        
+
+        <!-- DAISY requirements -->
+        <meta property="schema:accessMode">textual</meta>
+        <meta property="schema:accessMode">visual</meta>
+        <meta property="schema:accessModeSufficient">textual, visual</meta>
+        <meta property="schema:accessibilityFeature">structuralNavigation</meta> 
+        <meta property="schema:accessibilityHazard">none</meta> 
+        <meta property="schema:accessibilitySummary">The publication contains structural and page navigation.</meta>
+
+
+    </metadata>
+    <manifest>
+        <item id="html0" href="xhtml/raw/sto7mt.xhtml" media-type="application/xhtml+xml"/>
+<item id="contents" href="xhtml/raw/contents.xhtml"  properties="nav" media-type="application/xhtml+xml"/>
+<item id="ncx" href="xhtml/raw/contents.ncx"  media-type="application/x-dtbncx+xml"/>
+<item id="img0" href="imgs/1000914869.png" media-type="image/png"/>
+<item id="img1" href="imgs/cover1.png" properties="cover-image" media-type="image/png"/>
+<item id="img2" href="imgs/equation116.png" media-type="image/png"/>
+<item id="img3" href="imgs/equation130.png" media-type="image/png"/>
+<item id="img4" href="imgs/equation198.png" media-type="image/png"/>
+<item id="img5" href="imgs/equation213.png" media-type="image/png"/>
+<item id="img6" href="imgs/equation23.png" media-type="image/png"/>
+<item id="img7" href="imgs/equation5.png" media-type="image/png"/>
+<item id="img8" href="imgs/equation584.png" media-type="image/png"/>
+<item id="img9" href="imgs/equation644.png" media-type="image/png"/>
+<item id="img10" href="imgs/equation689.png" media-type="image/png"/>
+<item id="img11" href="imgs/equation794.png" media-type="image/png"/>
+<item id="img12" href="imgs/equation923.png" media-type="image/png"/>
+<item id="img13" href="imgs/equation944.png" media-type="image/png"/>
+<item id="img14" href="imgs/thumbs/thumb_tokoperlengkap.png" media-type="image/png"/>
+<item id="img15" href="imgs/unit1_20260105_00385.png" media-type="image/png"/>
+<item id="img16" href="../_kmeta/ktemplate/icon.png" media-type="image/png"/>
+
+    </manifest>
+    <spine toc="ncx">
+        <itemref idref="html0" properties="rendition:layout-reflowable"/>
+
+    </spine>
+
+    
+    
+</package>
